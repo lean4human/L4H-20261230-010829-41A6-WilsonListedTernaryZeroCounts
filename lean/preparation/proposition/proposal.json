@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "Conjecture 1: Sequence A104320 never obtains the values in this sequence",
+      "id": "conjecture",
+      "lean_fragment": "∀ n : ℕ, wilsonZeroCount n ∉ wilsonListedCounts",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-39ef57c8465d431c1bcd0f8e2b9f76aa7951ff79",
+  "reading": {
+    "en": {
+      "contribution": "The claim concerns membership in the range at each of forty-four stated values. Checking a bounded range of exponents cannot exclude a later witness.",
+      "credit": "David W. Wilson posed both conjectures in the OEIS entry. Antti Karttunen edited the comments. Yagub N. Aliyev proved that long zero blocks occur, which gives unbounded attained counts. Xuyi Ren and Christian Roettger computed digit statistics through one million exponents.",
+      "motivation": "Decide whether every member of Wilson’s fixed list is absent from the range.",
+      "statement": "Does the zero count of every power of two avoid all of the following forty-four values? $115, 124, 139, 243, 367, 445, 783, 914, 958, 1095, 1112, 1200, 1239, 1312, 1487, 1752, 1902, 2013, 2504, 2583, 2620, 2697, 2725, 2754, 2881, 3015, 3365, 3443, 3612, 3673, 3980, 3984, 4002, 4105, 4184, 4212, 4315, 4343, 4394, 4477, 4516, 4862, 4918, 5100$",
+      "title": "Wilson’s listed missing ternary zero counts"
+    },
+    "zh": {
+      "contribution": "判定 Wilson 固定清单中的每个计数是否都不在值域中。",
+      "credit": "David W. Wilson 在 OEIS 条目中提出两条猜想，Antti Karttunen 编辑了评注。Yagub N. Aliyev 证明了长零段可以出现，因此实际取到的计数无界。Xuyi Ren 与 Christian Roettger 计算了截至一百万指数的数位统计。",
+      "motivation": "判定 Wilson 固定清单中的每个计数是否都不在值域中。",
+      "statement": "每个二的幂的零数字计数是否都避开以下四十四个值？$115, 124, 139, 243, 367, 445, 783, 914, 958, 1095, 1112, 1200, 1239, 1312, 1487, 1752, 1902, 2013, 2504, 2583, 2620, 2697, 2725, 2754, 2881, 3015, 3365, 3443, 3612, 3673, 3980, 3984, 4002, 4105, 4184, 4212, 4315, 4343, 4394, 4477, 4516, 4862, 4918, 5100$",
+      "title": "Wilson 列举的三进制零数字缺失计数"
+    }
+  },
+  "repository": "lean4human/L4H-20261230-010829-41A6-WilsonListedTernaryZeroCounts",
+  "review_scope": {
+    "boundary_cases": "The power at exponent zero is one and contributes a count of zero.",
+    "correspondence": {
+      "conclusion": "Does the zero count of every power of two avoid all of the following forty-four values? $115, 124, 139, 243, 367, 445, 783, 914, 958, 1095, 1112, 1200, 1239, 1312, 1487, 1752, 1902, 2013, 2504, 2583, 2620, 2697, 2725, 2754, 2881, 3015, 3365, 3443, 3612, 3673, 3980, 3984, 4002, 4105, 4184, 4212, 4315, 4343, 4394, 4477, 4516, 4862, 4918, 5100$",
+      "correspondence": "Nonmembership in the fixed count set is asserted for every natural exponent.",
+      "definitions": "Lean counts zeros in the little-endian base-three digit list. Order does not affect the count.",
+      "hypotheses": "For a nonnegative integer $n$, count the zeros in the ordinary base-three expansion of $2^n$, without leading zeros. The expansion of $2^0$ is the single digit $1$.",
+      "reviewer": "site-review-kV7SzY3nFqb1PZIVOsSNtxxtEL33-Bl4OfFq79NSEu4",
+      "scope": "The exponent and the digit count range over natural numbers. The fixed list is taken from the same edition.",
+      "source_statement": "Conjecture 1: Sequence A104320 never obtains the values in this sequence"
+    },
+    "dependencies": "Mathlib natural-number digits, list counting and finite or infinite sets.",
+    "domains": "All nonnegative integer exponents are used. The second conjecture concerns all nonnegative integer counts.",
+    "nonvacuity": "The standard digit expansion is defined for every positive integer power of two.",
+    "preparer": "site-publication-39ef57c8465d431c1bcd0f8e2b9f76aa7951ff79",
+    "reviewer": "site-review-kV7SzY3nFqb1PZIVOsSNtxxtEL33-Bl4OfFq79NSEu4",
+    "source_sha256": "f6678767d6cbe77bb3a6b485de2785779440a2407316145ae3c52b96e49e54fb",
+    "target_digest": "0ab9c2c9e5515c9aecce10bd5bb81d9bc51d061fe2864a6b1d13108a294696e9"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "David W. Wilson"
+    ],
+    "locator": "OEIS A036462, revision 27, lines 2 through 5 and line 6, Conjecture 1",
+    "path": "README.md",
+    "prior_credit": "David W. Wilson posed both conjectures in the OEIS entry. Antti Karttunen edited the comments. Yagub N. Aliyev proved that long zero blocks occur, which gives unbounded attained counts. Xuyi Ren and Christian Roettger computed digit statistics through one million exponents.",
+    "revision": "39ef57c8465d431c1bcd0f8e2b9f76aa7951ff79",
+    "sha256": "f6678767d6cbe77bb3a6b485de2785779440a2407316145ae3c52b96e49e54fb"
+  },
+  "source_digest": "f6678767d6cbe77bb3a6b485de2785779440a2407316145ae3c52b96e49e54fb",
+  "sources": {
+    "README.md": {
+      "sha256": "f6678767d6cbe77bb3a6b485de2785779440a2407316145ae3c52b96e49e54fb"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wilsonZeroCount (n : ℕ) : ℕ :=\n  (Nat.digits 3 (2 ^ n)).count 0\n\ndef wilsonListedCounts : Finset ℕ :=\n  {115, 124, 139, 243, 367, 445, 783, 914, 958, 1095, 1112, 1200, 1239,\n    1312, 1487, 1752, 1902, 2013, 2504, 2583, 2620, 2697, 2725, 2754,\n    2881, 3015, 3365, 3443, 3612, 3673, 3980, 3984, 4002, 4105, 4184,\n    4212, 4315, 4343, 4394, 4477, 4516, 4862, 4918, 5100}\n\ndef wishpool_target_prop : Prop :=\n  ∀ n : ℕ, wilsonZeroCount n ∉ wilsonListedCounts\n",
+    "state": "preparing",
+    "target_digest": "0ab9c2c9e5515c9aecce10bd5bb81d9bc51d061fe2864a6b1d13108a294696e9"
+  },
+  "target_id": "proposition"
+}
