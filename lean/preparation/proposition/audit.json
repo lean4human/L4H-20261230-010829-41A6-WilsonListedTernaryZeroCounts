@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The exponent zero gives the single digit one and count zero. Exponents five, eight, thirteen and fifteen give counts one, two, four and zero respectively.",
+      "clause": "conjecture",
+      "conclusion": "The count never belongs to the supplied finite set. I compared the ordered forty-four encoded numerals with all three data lines and found exact agreement.",
+      "definitions": "Nat.digits at base three produces the ordinary digits of the positive power of two in reverse order; reversing positions does not change the number of zeros.",
+      "dependencies": "Only natural powers, base-three digits, list counting, finite-set membership and universal quantification are used. The cited digit results are background and not premises.",
+      "hypotheses": "There are no extra arithmetic premises. The exponent can be zero, and powers of two are positive, so the empty expansion of zero never enters the claim.",
+      "nonvacuity": "All natural exponents define genuine positive integers. At exponent zero the count is zero, which is absent from the proposed exclusion list starting at one hundred fifteen.",
+      "quantifiers": "Every natural exponent is quantified without an upper cutoff, and nonmembership excludes every member of the fixed forty-four element set.",
+      "scope_and_credit": "Line six attributes the conjecture to David W. Wilson and names Antti Karttunen as editor. Both translations and target registration preserve those distinct roles.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4dfb09bf307baf5d396894521c2f4534ebe9d1133aa3fb3848936ae359510468",
+  "repository": "lean4human/L4H-20261230-010829-41A6-WilsonListedTernaryZeroCounts",
+  "reviewer_operation": "site-review-kV7SzY3nFqb1PZIVOsSNtxxtEL33-Bl4OfFq79NSEu4",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The fixed entry's first conjecture excludes every value printed on lines two through four from the zero counts defined on line five and by A104320. The Lean predicate quantifies over every nonnegative exponent and tests nonmembership in exactly those forty-four values. The inverse undefinedness is handled separately as a consequence, and the second conjecture has its own target. Thus no exponent restriction, digit convention or listed value is lost.",
+  "source_digest": "f6678767d6cbe77bb3a6b485de2785779440a2407316145ae3c52b96e49e54fb",
+  "target_id": "proposition"
+}
